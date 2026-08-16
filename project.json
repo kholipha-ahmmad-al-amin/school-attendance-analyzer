@@ -1,0 +1,17 @@
+{
+  "number": 413,
+  "name": "school-attendance-analyzer",
+  "title": "School Attendance Analyzer",
+  "niche": "attendance pattern support planning",
+  "target_user": "education coordinators",
+  "primary_skill": "Pandas analytics",
+  "secondary_skills": "Analyzer, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "compare records and explain the largest drivers for attendance pattern support planning.",
+  "input_data": "tabular sample records",
+  "expected_output": "ranked analysis report",
+  "uniqueness": "Domain school-attendance addresses attendance pattern support planning; workflow analyzer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 42,
+  "workflow_index": 3
+}
